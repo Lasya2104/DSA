@@ -1,28 +1,22 @@
 class Solution {
 public:
     int characterReplacement(string s, int k) {
-        int n=s.size();
-        int l=0,r=0,maxf=0,hash[26]={0},maxlen=0;
-        while(r<n)
+        int l=0,r=0;
+        int max_frq=0,max_len=0;
+        vector<int>frq(26,0);
+        while(r<s.size())
         {
-            hash[s[r]-'A']++;
-            maxf=max(maxf,hash[s[r]-'A']);
-            if((r-l+1)-maxf>k)
+            frq[s[r]-'A']++;
+            max_frq = max(max_frq, frq[s[r]-'A']);
+            int rep=(r-l+1)-max_frq;
+            if(rep>k)
             {
-                hash[s[l]-'A']--;
-                maxf=0;
-                for(int i=0;i<26;i++)
-                {
-                    maxf=max(maxf,hash[i]);
-                }
-                l=l+1;
+                frq[s[l]-'A']--;
+                l++;
             }
-            if((r-l+1)-maxf<=k)
-            {
-                maxlen=max(maxlen,(r-l+1));
-            }
-            r=r+1;
+            max_len=max(max_len,r-l+1);
+            r++;
         }
-        return maxlen;
+        return max_len;
     }
 };
