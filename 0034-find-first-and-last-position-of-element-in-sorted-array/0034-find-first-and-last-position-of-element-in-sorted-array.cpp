@@ -1,10 +1,10 @@
 class Solution {
 public:
     vector<int> searchRange(vector<int>& nums, int target) {
-        //first position
         int low=0,high=nums.size()-1;
         vector<int>res;
         int ans1=-1,ans2=-1;
+        //first position
         while(low<=high)
         {
             int mid=(low+high)/2;
