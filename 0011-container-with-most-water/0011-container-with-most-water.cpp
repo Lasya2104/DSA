@@ -1,21 +1,20 @@
 class Solution {
 public:
     int maxArea(vector<int>& height) {
-        int left=0,right=height.size()-1;
-        int max_water=INT_MIN;
-        while(left<right)
+        int l=0,r=height.size()-1;
+        int maxi=INT_MIN;
+        while(l<=r)
         {
-            int x=min(height[left],height[right])*(right-left);
-            max_water=max(max_water,x);
-            if(height[left]<height[right])
+            maxi=max(maxi,(min(height[l],height[r])*(r-l)));
+            if(height[l]<height[r])
             {
-                left++;
+                l++;
             }
             else
             {
-                right--;
+                r--;
             }
         }
-        return max_water;
+        return maxi;
     }
 };
