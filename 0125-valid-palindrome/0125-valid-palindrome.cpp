@@ -1,24 +1,26 @@
 class Solution {
 public:
     bool isPalindrome(string s) {
-        string filtered;
-        for (char c : s) {
-            if (isalnum(c)) {
-                filtered += tolower(c);
-            }
+        transform(s.begin(), s.end(), s.begin(), ::tolower);
+        if(s.size()==1)return true;
+        string res="";
+        for(int i=0;i<s.size();i++)
+        {
+            if((s[i]>='a' && s[i]<='z') || (s[i]>='0' && s[i]<='9'))res+=s[i];
         }
-
-        int left = 0;
-        int right = filtered.size() - 1;
-
-        while (left < right) {
-            if (filtered[left] != filtered[right]) {
+        cout<<res;
+        int l=0,r=res.size()-1;
+        while(l<=r)
+        {
+            if(res[l]==res[r])
+            {
+                l++;r--;
+            }
+            else
+            {
                 return false;
             }
-            left++;
-            right--;
         }
-
-        return true;        
+        return true;
     }
 };
