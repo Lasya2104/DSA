@@ -1,0 +1,19 @@
+class Solution {
+public:
+    long long subArrayRanges(vector<int>& nums) {
+        long long sum=0;
+        int mini=INT_MAX,maxi=INT_MIN;
+        for(int i=0;i<nums.size();i++)
+        {
+            mini=INT_MAX;
+            maxi=INT_MIN;
+            for(int j=i;j<nums.size();j++)
+            {
+                mini=min(mini,nums[j]);
+                maxi=max(maxi,nums[j]);
+                sum+=(long long)(maxi-mini);
+            }
+        }
+        return sum;
+    }
+};
