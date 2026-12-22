@@ -6,13 +6,13 @@ public:
         {
             mp[s[i]]++;
         }
-        vector<int> freq;
-        for(auto &p : mp)
+        vector<int>freq;
+        for(auto &p:mp)
         {
             freq.push_back(p.second);
         }
-        sort(freq.begin(), freq.end());
-        if(freq.size() <= k)return 0;
+        sort(freq.begin(),freq.end());
+        if(freq.size()<=k)return 0;
         int del=0;
         for(int i=0;i<freq.size() && i<freq.size()-k;i++)
         {
