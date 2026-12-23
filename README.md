@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1797-design-authentication-manager](https://github.com/Lasya2104/DSA/tree/master/1797-design-authentication-manager) |
 | [1848-sum-of-unique-elements](https://github.com/Lasya2104/DSA/tree/master/1848-sum-of-unique-elements) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Lasya2104/DSA/tree/master/1960-check-if-the-sentence-is-pangram) |
+| [2262-total-appeal-of-a-string](https://github.com/Lasya2104/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/Lasya2104/DSA/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Lasya2104/DSA/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2965-find-missing-and-repeated-values](https://github.com/Lasya2104/DSA/tree/master/2965-find-missing-and-repeated-values) |
@@ -488,6 +489,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Lasya2104/DSA/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/Lasya2104/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1960-check-if-the-sentence-is-pangram](https://github.com/Lasya2104/DSA/tree/master/1960-check-if-the-sentence-is-pangram) |
+| [2262-total-appeal-of-a-string](https://github.com/Lasya2104/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2346-largest-3-same-digit-number-in-string](https://github.com/Lasya2104/DSA/tree/master/2346-largest-3-same-digit-number-in-string) |
 | [2887-sort-vowels-in-a-string](https://github.com/Lasya2104/DSA/tree/master/2887-sort-vowels-in-a-string) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Lasya2104/DSA/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -568,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Lasya2104/DSA/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/Lasya2104/DSA/tree/master/1406-stone-game-iii) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Lasya2104/DSA/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [2262-total-appeal-of-a-string](https://github.com/Lasya2104/DSA/tree/master/2262-total-appeal-of-a-string) |
 ## Sliding Window
 |  |
 | ------- |
