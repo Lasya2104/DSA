@@ -1,29 +1,21 @@
 class Solution {
 public:
     long long appealSum(string s) {
-        set<char> st;
-        for(int i = 0; i < s.size(); i++)
+        set<char>st(s.begin(),s.end());
+        long long res=0;
+        for(auto ch:st)
         {
-            st.insert(s[i]);
-        }
-
-        long long ans = 0;
-
-        for(auto ch : st)
-        {
-            int first = -1;
-            int prev = -1;
-
-            for(int i = 0; i < s.size(); i++)
+            int f=-1;
+            int p=-1;
+            for(int i=0;i<s.size();i++)
             {
-                if(s[i] == ch)
+                if(s[i]==ch)
                 {
-                    ans += (i - prev) * (s.size() - i);
-                    prev = i;
+                    res+=(i-p)*(s.size()-i);
+                    p=i;
                 }
             }
         }
-
-        return ans;
+        return res;
     }
 };
