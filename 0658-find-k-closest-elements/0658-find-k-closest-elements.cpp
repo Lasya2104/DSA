@@ -15,7 +15,6 @@ public:
         sort(vec.begin(), vec.end(), [](const auto& a, const auto& b) {
         if(a.second == b.second)
             return a.first < b.first;
-
         return a.second < b.second;
         });
         vector<int>res;
