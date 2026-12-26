@@ -1,32 +1,23 @@
 class Solution {
 public:
     string frequencySort(string s) {
-        map<char,int>mp;
+        unordered_map<char,int>mp;
         for(int i=0;i<s.size();i++)
         {
             mp[s[i]]++;
         }
-        string ans="";
-        vector<int>frq;
-        for(auto &p:mp)
+        vector<pair<char,int>> v(mp.begin(), mp.end());
+        sort(v.begin(), v.end(), [](pair<char,int> a, pair<char,int> b) {
+            return a.second > b.second;
+        });
+        string res="";
+        for(int i=0;i<v.size();i++)
         {
-            frq.push_back(p.second);
-        }
-        sort(frq.rbegin(),frq.rend());
-        for(int i=0;i<frq.size();i++)
-        {
-            for(auto &p:mp)
+            for(int j=1;j<=v[i].second;j++)
             {
-                if(frq[i]==p.second)
-                {
-                    while(p.second>0)
-                    {
-                        ans+=p.first;
-                        p.second--;
-                    }
-                }
+                res+=v[i].first;
             }
         }
-        return ans;
+        return res;
     }
 };
