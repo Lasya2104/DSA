@@ -282,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Lasya2104/DSA/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/Lasya2104/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Lasya2104/DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Lasya2104/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Lasya2104/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Lasya2104/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Lasya2104/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -410,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Lasya2104/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Lasya2104/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Lasya2104/DSA/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Lasya2104/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Lasya2104/DSA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Lasya2104/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Lasya2104/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -470,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Lasya2104/DSA/tree/master/0179-largest-number) |
 | [0214-shortest-palindrome](https://github.com/Lasya2104/DSA/tree/master/0214-shortest-palindrome) |
 | [0227-basic-calculator-ii](https://github.com/Lasya2104/DSA/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/Lasya2104/DSA/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Lasya2104/DSA/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Lasya2104/DSA/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Lasya2104/DSA/tree/master/0392-is-subsequence) |
