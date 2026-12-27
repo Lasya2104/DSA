@@ -3,24 +3,18 @@ public:
     string reverseWords(string s) {
         stringstream ss(s);
         string word;
-        vector<string>res;
+        vector<string>words;
         while(ss>>word)
         {
-            res.push_back(word);
+            words.push_back(word);
         }
-        reverse(res.begin(),res.end());
-        string ans="";
-        for(int i=0;i<res.size();i++)
+        reverse(words.begin(),words.end());
+        string res="";
+        for(int i=0;i<words.size()-1;i++)
         {
-            if(i!=res.size()-1)
-            {
-                ans+=res[i]+" ";
-            }
-            else
-            {
-                ans+=res[i];
-            }
+            res+=words[i]+" ";
         }
-        return ans;
+        res+=words[words.size()-1];
+        return res;
     }
 };
